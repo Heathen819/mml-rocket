@@ -1,0 +1,35 @@
+<m-group y="0">
+  <!-- launch pad -->
+  <m-cube y="-0.6" sx="4" sy="0.2" sz="4" color="#4b5563"></m-cube>
+
+  <!-- smoke puffs -->
+  <m-sphere y="-0.2" x="-0.6" z="0.3" sx="0.25" sy="0.12" sz="0.25" color="#cbd5e1" opacity="0.75">
+    <m-attr-anim attr="sy" start="0.12" end="0.5" duration="1200" loop="true"></m-attr-anim>
+    <m-attr-anim attr="opacity" start="0.75" end="0.05" duration="1200" loop="true"></m-attr-anim>
+  </m-sphere>
+  <m-sphere y="-0.2" x="0.6" z="-0.2" sx="0.22" sy="0.1" sz="0.22" color="#cbd5e1" opacity="0.75">
+    <m-attr-anim attr="sy" start="0.1" end="0.45" duration="1300" loop="true"></m-attr-anim>
+    <m-attr-anim attr="opacity" start="0.75" end="0.05" duration="1300" loop="true"></m-attr-anim>
+  </m-sphere>
+
+  <!-- rocket -->
+  <m-group id="rocket" y="0.15">
+    <!-- full takeoff -->
+    <m-attr-anim attr="y" start="0.15" end="8" duration="5000" easing="easeInQuad" loop="false"></m-attr-anim>
+
+    <!-- body -->
+    <m-cylinder y="0.8" radius="0.18" height="1.2" color="#f8fafc"></m-cylinder>
+    <!-- nose -->
+    <m-sphere y="1.5" radius="0.2" sx="1" sy="0.7" sz="1" color="#fb7185"></m-sphere>
+    <!-- window -->
+    <m-sphere y="0.95" z="0.17" radius="0.08" color="#38bdf8"></m-sphere>
+
+    <!-- fins -->
+    <m-cube x="-0.22" y="0.35" sx="0.12" sy="0.3" sz="0.12" color="#fb7185"></m-cube>
+    <m-cube x="0.22" y="0.35" sx="0.12" sy="0.3" sz="0.12" color="#fb7185"></m-cube>
+
+    <!-- flame -->
+    <m-cylinder id="flame" y="0.02" radius="0.08" height="0.35" color="#f59e0b"></m-cylinder>
+    <m-attr-anim attr="sy" start="1" end="1.8" duration="120" easing="easeInOutSine" loop="true" ping-pong="true"></m-attr-anim>
+  </m-group>
+</m-group>
